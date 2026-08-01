@@ -1,0 +1,22 @@
+llm:
+provider: groq
+model:  llama-3.3-70b-versatile
+temperature: 0.1
+max_tokens: 2048 # maximun token output need to be generated
+
+
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  dimension: 384
+
+
+chunkings:
+  chunk_size: 500
+  chunk_overlap: 50
+
+
+pinecone:
+  index_name: nyayasaathi-legal
+  metric : cosine
+  cloud : aws 
+  region: us-east-1
