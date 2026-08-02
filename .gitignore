@@ -1,0 +1,15 @@
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+.env
+.vscode/
+__pycache__/
+*.pyc
+data/processed/
+logs/
+memories/
+*.sqlite
+*.db
